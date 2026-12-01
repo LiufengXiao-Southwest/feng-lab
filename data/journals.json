@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "jcr_year": "2024",
   "sources": {
     "easyscholar": "easyscholar.cc — JCR impact factor, JCR quartile, CAS tiers; refreshed every run",
@@ -8,13 +8,32 @@
     "openalex": "api.openalex.org — names, ISSNs, h-index, OA status; refreshed every run"
   },
   "attribution": "SCImago, (n.d.). SJR — SCImago Journal & Country Rank [Portal]. Powered by Scopus.",
-  "count": 51,
+  "count": 62,
   "journals": [
     {
       "name": "Annals of Biomedical Engineering",
-      "aliases": [],
+      "aliases": [
+        "Annals of biomedical engineering (Online)",
+        "Annals of biomedical engineering (Print)"
+      ],
       "issn": [
-        "0090-6964"
+        "0090-6964",
+        "0191-5649",
+        "1573-9686"
+      ],
+      "publisher": "Springer Science+Business Media",
+      "openalex_id": "S141152059",
+      "openalex_2yr": 6.65,
+      "h_index": 213,
+      "works_count": 8038,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Engineering / Biomedical Engineering",
+        "Biochemistry, Genetics and Molecular Biology / Cell Biology",
+        "Medicine / Surgery",
+        "Medicine / Cardiology and Cardiovascular Medicine"
       ],
       "jcr_if": "5.2",
       "jcr_if5": "4.1",
@@ -25,6 +44,29 @@
       "esi": "分子生物与遗传学",
       "jcr_year": "2024",
       "if_provider": "easyscholar"
+    },
+    {
+      "name": "Applied Sciences",
+      "issn": [
+        "2076-3417"
+      ],
+      "aliases": [
+        "Applied Sciences (Switzerland)",
+        "Applied Sciences (Web)"
+      ],
+      "publisher": "Multidisciplinary Digital Publishing Institute",
+      "openalex_2yr": 4.95,
+      "h_index": 271,
+      "works_count": 95341,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Computer Science / Computer Vision and Pattern Recognition",
+        "Engineering / Mechanics of Materials",
+        "Engineering / Civil and Structural Engineering",
+        "Computer Science / Artificial Intelligence"
+      ]
     },
     {
       "name": "Arthroscopy",
@@ -47,9 +89,27 @@
     },
     {
       "name": "BMC Sports Science Medicine and Rehabilitation",
-      "aliases": [],
+      "aliases": [
+        "BioMed Central sports science, medicine and rehabilitation",
+        "Sports science, medicine & rehabilitation"
+      ],
       "issn": [
         "2052-1847"
+      ],
+      "publisher": "BioMed Central",
+      "openalex_id": "S4210191135",
+      "openalex_2yr": 6.11,
+      "h_index": 77,
+      "works_count": 2384,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Engineering / Biomedical Engineering",
+        "Psychology / Developmental and Educational Psychology"
       ],
       "sjr": 0.999,
       "sjr_quartile": "Q1",
@@ -73,10 +133,28 @@
       "name": "British Journal of Sports Medicine",
       "aliases": [
         "BJSM",
+        "BJSM online",
+        "BJSM,",
         "Br J Sports Med"
       ],
       "issn": [
-        "0306-3674"
+        "0306-3674",
+        "1473-0480"
+      ],
+      "publisher": "BMJ",
+      "openalex_id": "S136578784",
+      "openalex_2yr": 5.05,
+      "h_index": 357,
+      "works_count": 13952,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Engineering / Biomedical Engineering",
+        "Medicine / Physiology (medical)",
+        "Medicine / Surgery"
       ],
       "sjr": 4.847,
       "sjr_quartile": "Q1",
@@ -99,13 +177,57 @@
       "if_provider": "easyscholar"
     },
     {
+      "name": "ECS Meeting Abstracts",
+      "issn": [
+        "1091-8213",
+        "2151-2035",
+        "2151-2043",
+        "2152-8365"
+      ],
+      "aliases": [
+        "ECS meeting"
+      ],
+      "publisher": "Institute of Physics",
+      "openalex_2yr": 0.12,
+      "h_index": 23,
+      "works_count": 106932,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Engineering / Electrical and Electronic Engineering",
+        "Energy / Renewable Energy, Sustainability and the Environment",
+        "Engineering / Automotive Engineering",
+        "Materials Science / Materials Chemistry"
+      ]
+    },
+    {
       "name": "European Journal of Applied Physiology",
       "aliases": [
+        "Applied physiology (2000. Internet)",
+        "Applied physiology (2000. Print)",
         "EJAP",
-        "Eur J Appl Physiol"
+        "Eur J Appl Physiol",
+        "Internationale Zeitschrift für Angewandte Physiologie Einschliesslich Arbeitsphysiologie"
       ],
       "issn": [
-        "1439-6319"
+        "1439-6319",
+        "0020-9376",
+        "1439-6327"
+      ],
+      "publisher": "Springer Science+Business Media",
+      "openalex_id": "S205145379",
+      "openalex_2yr": 3.52,
+      "h_index": 262,
+      "works_count": 12217,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Physiology (medical)",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Engineering / Biomedical Engineering",
+        "Nursing / Nutrition and Dietetics"
       ],
       "sjr": 0.985,
       "sjr_quartile": "Q1",
@@ -132,7 +254,23 @@
         "EJSS"
       ],
       "issn": [
-        "1746-1391"
+        "1746-1391",
+        "1536-7290"
+      ],
+      "publisher": "Wiley",
+      "openalex_id": "S18135458",
+      "openalex_2yr": 3.79,
+      "h_index": 137,
+      "works_count": 3020,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Psychology / Developmental and Educational Psychology",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Engineering / Biomedical Engineering"
       ],
       "sjr": 1.137,
       "sjr_quartile": "Q1",
@@ -155,9 +293,27 @@
     },
     {
       "name": "European journal of medical research",
-      "aliases": [],
+      "aliases": [
+        "European journal of medical research (Print)"
+      ],
       "issn": [
-        "0949-2321"
+        "0949-2321",
+        "2047-783X"
+      ],
+      "publisher": "BioMed Central",
+      "openalex_id": "S64516541",
+      "openalex_2yr": 6.4,
+      "h_index": 91,
+      "works_count": 5881,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Critical Care and Intensive Care Medicine",
+        "Medicine / Oncology",
+        "Medicine / Endocrinology, Diabetes and Metabolism",
+        "Biochemistry, Genetics and Molecular Biology / Cancer Research",
+        "Medicine / Clinical Neurology"
       ],
       "jcr_if": "4.8",
       "jcr_if5": "4.4",
@@ -172,9 +328,27 @@
     {
       "name": "Exercise Science",
       "issn": [
-        "1226-1726"
+        "1226-1726",
+        "2384-0544"
       ],
-      "aliases": [],
+      "aliases": [
+        "Exerecise science",
+        "Official Journal of the Korea Exercise Science Academy"
+      ],
+      "publisher": "Korean Society of Exercise Physiology",
+      "openalex_2yr": 0.64,
+      "h_index": 12,
+      "works_count": 1393,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Physiology (medical)",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Biochemistry, Genetics and Molecular Biology / Molecular Biology"
+      ],
       "sjr": 0.169,
       "sjr_quartile": "Q4",
       "sjr_categories": {
@@ -219,6 +393,22 @@
       "issn": [
         "2296-861X"
       ],
+      "publisher": "Frontiers Media",
+      "openalex_id": "S2596909297",
+      "openalex_2yr": 6.86,
+      "h_index": 179,
+      "works_count": 15644,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Biochemistry, Genetics and Molecular Biology / Molecular Biology",
+        "Medicine / Physiology (medical)",
+        "Nursing / Nutrition and Dietetics",
+        "Agricultural and Biological Sciences / Food Science",
+        "Medicine / Biochemistry (medical)"
+      ],
       "jcr_if": "5.5",
       "jcr_if5": "6.1",
       "jcr_quartile": "Q1",
@@ -231,9 +421,25 @@
     },
     {
       "name": "Frontiers in Physiology",
-      "aliases": [],
+      "aliases": [
+        "Frontiers in Physiology (Web)"
+      ],
       "issn": [
         "1664-042X"
+      ],
+      "publisher": "Frontiers Media",
+      "openalex_id": "S52732750",
+      "openalex_2yr": 5.28,
+      "h_index": 252,
+      "works_count": 20546,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Physiology (medical)",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Cardiology and Cardiovascular Medicine",
+        "Biochemistry, Genetics and Molecular Biology / Molecular Biology"
       ],
       "jcr_if": "4.3",
       "jcr_if5": "4.5",
@@ -250,6 +456,21 @@
       "aliases": [],
       "issn": [
         "2624-9367"
+      ],
+      "publisher": "Frontiers Media",
+      "openalex_id": "S4210180255",
+      "openalex_2yr": 4.7,
+      "h_index": 75,
+      "works_count": 4249,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Psychology / Developmental and Educational Psychology",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Social Sciences / Sociology and Political Science",
+        "Medicine / Physiology (medical)"
       ],
       "sjr": 0.825,
       "sjr_quartile": "Q2",
@@ -273,10 +494,27 @@
     {
       "name": "Gait & Posture",
       "aliases": [
-        "Gait and Posture"
+        "Gait and Posture",
+        "Gait and posture"
       ],
       "issn": [
-        "1879-2219"
+        "1879-2219",
+        "0966-6362"
+      ],
+      "publisher": "Elsevier BV",
+      "openalex_id": "S156006901",
+      "openalex_2yr": 1.68,
+      "h_index": 247,
+      "works_count": 14452,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Engineering / Biomedical Engineering",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Medicine / Rehabilitation",
+        "Neuroscience / Cognitive Neuroscience",
+        "Medicine / Orthopedics and Sports Medicine"
       ],
       "sjr": 0.842,
       "sjr_quartile": "Q2",
@@ -298,10 +536,48 @@
       "if_provider": "easyscholar"
     },
     {
-      "name": "IEEE Journal of Biomedical and Health Informatics",
-      "aliases": [],
+      "name": "Genetics and Molecular Research",
       "issn": [
-        "2168-2194"
+        "1676-5680"
+      ],
+      "aliases": [],
+      "publisher": "Research Foundation of Ribeirão Preto",
+      "openalex_2yr": 0.61,
+      "h_index": 78,
+      "works_count": 10097,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Biochemistry, Genetics and Molecular Biology / Genetics",
+        "Agricultural and Biological Sciences / Plant Science"
+      ]
+    },
+    {
+      "name": "IEEE Journal of Biomedical and Health Informatics",
+      "aliases": [
+        "Biomedical and health informatics",
+        "IEEE J Biomed Health Inform",
+        "J-BHI"
+      ],
+      "issn": [
+        "2168-2194",
+        "2168-2208"
+      ],
+      "publisher": "Institute of Electrical and Electronics Engineers",
+      "openalex_id": "S2495854775",
+      "openalex_2yr": 8.97,
+      "h_index": 185,
+      "works_count": 6900,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Computer Science / Computer Vision and Pattern Recognition",
+        "Engineering / Biomedical Engineering",
+        "Neuroscience / Cognitive Neuroscience",
+        "Health Professions / Health Information Management",
+        "Medicine / Cardiology and Cardiovascular Medicine"
       ],
       "jcr_if": "7.7",
       "jcr_if5": "8.0",
@@ -320,10 +596,49 @@
       "issn": []
     },
     {
-      "name": "International Journal of Advanced Robotic Systems",
-      "aliases": [],
+      "name": "International Journal For Multidisciplinary Research",
       "issn": [
-        "1729-8806"
+        "2582-2160"
+      ],
+      "aliases": [],
+      "publisher": "",
+      "openalex_2yr": 0.64,
+      "h_index": 41,
+      "works_count": 35934,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Arts and Humanities / History",
+        "Social Sciences / Sociology and Political Science",
+        "Business, Management and Accounting / Marketing",
+        "Arts and Humanities / Religious studies",
+        "Arts and Humanities / Literature and Literary Theory",
+        "Medicine / Complementary and alternative medicine"
+      ]
+    },
+    {
+      "name": "International Journal of Advanced Robotic Systems",
+      "aliases": [
+        "ARS",
+        "ARS online"
+      ],
+      "issn": [
+        "1729-8806",
+        "1729-8814"
+      ],
+      "publisher": "SAGE Publishing",
+      "openalex_id": "S169266912",
+      "openalex_2yr": 2.43,
+      "h_index": 91,
+      "works_count": 3153,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Engineering / Control and Systems Engineering",
+        "Computer Science / Computer Vision and Pattern Recognition",
+        "Engineering / Biomedical Engineering"
       ],
       "jcr_if": "1.7",
       "jcr_if5": "2.4",
@@ -336,12 +651,98 @@
       "if_provider": "easyscholar"
     },
     {
+      "name": "International Journal of Anatomy Radiology and Surgery",
+      "issn": [
+        "2277-8543",
+        "2455-6874"
+      ],
+      "aliases": [],
+      "publisher": "JCDR Research and Publications Pvt. Ltd.",
+      "openalex_2yr": 0.27,
+      "h_index": 11,
+      "works_count": 1057,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Anatomy",
+        "Arts and Humanities / Archeology (arts and humanities)",
+        "Engineering / Biomedical Engineering",
+        "Medicine / Surgery",
+        "Medicine / Gastroenterology",
+        "Medicine / Clinical Neurology"
+      ]
+    },
+    {
+      "name": "International Journal of Innovative Technologies in Social Science",
+      "issn": [
+        "2544-9338",
+        "2544-9435"
+      ],
+      "aliases": [
+        "IJITSS"
+      ],
+      "publisher": "RS Global (Poland)",
+      "openalex_2yr": 0.75,
+      "h_index": 15,
+      "works_count": 3331,
+      "is_oa": true,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Health Informatics",
+        "Biochemistry, Genetics and Molecular Biology / Molecular Biology",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Medicine / Endocrinology, Diabetes and Metabolism",
+        "Psychology / Experimental and Cognitive Psychology",
+        "Health Professions / General Health Professions"
+      ]
+    },
+    {
+      "name": "International Journal of Physical Education Sports Management and Yogic Sciences",
+      "issn": [
+        "2231-1394",
+        "2278-795X"
+      ],
+      "aliases": [],
+      "publisher": "",
+      "openalex_2yr": 0.15,
+      "h_index": 8,
+      "works_count": 296,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Psychology / Developmental and Educational Psychology",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Medicine / Physiology (medical)",
+        "Social Sciences / Education"
+      ]
+    },
+    {
       "name": "International Journal of Sport Nutrition and Exercise Metabolism",
       "aliases": [
-        "IJSNEM"
+        "IJSNEM",
+        "Sport nutrition and exercise metabolism"
       ],
       "issn": [
-        "1526-484X"
+        "1526-484X",
+        "1543-2742"
+      ],
+      "publisher": "Human Kinetics",
+      "openalex_id": "S54215592",
+      "openalex_2yr": 2.75,
+      "h_index": 130,
+      "works_count": 1585,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Nursing / Nutrition and Dietetics",
+        "Medicine / Physiology (medical)"
       ],
       "sjr": 1.007,
       "sjr_quartile": "Q1",
@@ -365,10 +766,26 @@
     {
       "name": "International Journal of Sports Medicine",
       "aliases": [
-        "Int J Sports Med"
+        "Int J Sports Med",
+        "International journal of sports medicine (Print)"
       ],
       "issn": [
-        "0172-4622"
+        "0172-4622",
+        "1439-3964"
+      ],
+      "publisher": "Thieme Medical Publishers (Germany)",
+      "openalex_id": "S26699211",
+      "openalex_2yr": 2.88,
+      "h_index": 212,
+      "works_count": 6516,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Nursing / Nutrition and Dietetics"
       ],
       "sjr": 0.773,
       "sjr_quartile": "Q2",
@@ -394,7 +811,23 @@
         "IJSPP"
       ],
       "issn": [
-        "1555-0265"
+        "1555-0265",
+        "1555-0273"
+      ],
+      "publisher": "Human Kinetics",
+      "openalex_id": "S2502187214",
+      "openalex_2yr": 4.23,
+      "h_index": 153,
+      "works_count": 3261,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Psychology / Developmental and Educational Psychology",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Engineering / Biomedical Engineering"
       ],
       "sjr": 1.833,
       "sjr_quartile": "Q1",
@@ -416,16 +849,48 @@
     },
     {
       "name": "International Journal of Strength and Conditioning",
-      "aliases": [],
+      "aliases": [
+        "IJSC"
+      ],
       "issn": [
         "2634-2235"
+      ],
+      "publisher": "International Universities Strength and Conditioning Association",
+      "openalex_id": "S4210228801",
+      "openalex_2yr": 2.27,
+      "h_index": 15,
+      "works_count": 264,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Psychology / Developmental and Educational Psychology",
+        "Engineering / Biomedical Engineering",
+        "Medicine / Physiology (medical)"
       ]
     },
     {
       "name": "JBJS Reviews",
-      "aliases": [],
+      "aliases": [
+        "JBJS Rev",
+        "Journal of bone and joint surgery reviews"
+      ],
       "issn": [
         "2329-9185"
+      ],
+      "publisher": "Lippincott Williams & Wilkins",
+      "openalex_id": "S2764567295",
+      "openalex_2yr": 3.95,
+      "h_index": 65,
+      "works_count": 1162,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Surgery",
+        "Medicine / Orthopedics and Sports Medicine"
       ],
       "sjr": 0.994,
       "sjr_quartile": "Q1",
@@ -444,9 +909,26 @@
     },
     {
       "name": "Journal of Applied Biomechanics",
-      "aliases": [],
+      "aliases": [
+        "JAB"
+      ],
       "issn": [
-        "1065-8483"
+        "1065-8483",
+        "1543-2688"
+      ],
+      "publisher": "International Society of Biomechanics",
+      "openalex_id": "S19745436",
+      "openalex_2yr": 2.14,
+      "h_index": 108,
+      "works_count": 1825,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Engineering / Biomedical Engineering",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Medicine / Surgery"
       ],
       "sjr": 0.503,
       "sjr_quartile": "Q3",
@@ -473,7 +955,23 @@
         "JAT"
       ],
       "issn": [
-        "1062-6050"
+        "1062-6050",
+        "1938-162X"
+      ],
+      "publisher": "National Athletic Trainers' Association",
+      "openalex_id": "S143305869",
+      "openalex_2yr": 3.17,
+      "h_index": 157,
+      "works_count": 2588,
+      "is_oa": true,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Engineering / Biomedical Engineering",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Medicine / Surgery",
+        "Medicine / Clinical Neurology"
       ],
       "sjr": 1.166,
       "sjr_quartile": "Q1",
@@ -500,7 +998,21 @@
         "J Biomech"
       ],
       "issn": [
-        "1873-2380"
+        "1873-2380",
+        "0021-9290"
+      ],
+      "publisher": "Elsevier BV",
+      "openalex_id": "S181675524",
+      "openalex_2yr": 3.57,
+      "h_index": 358,
+      "works_count": 24580,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Engineering / Biomedical Engineering",
+        "Medicine / Surgery",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation"
       ],
       "sjr": 0.722,
       "sjr_quartile": "Q2",
@@ -538,9 +1050,28 @@
     },
     {
       "name": "Journal of Dance Medicine & Science",
-      "aliases": [],
+      "aliases": [
+        "Dance medicine & science",
+        "Dance medicine and science",
+        "Journal of dance medicine and science"
+      ],
       "issn": [
-        "1089-313X"
+        "1089-313X",
+        "2374-8060"
+      ],
+      "publisher": "SAGE Publishing",
+      "openalex_id": "S2764821434",
+      "openalex_2yr": 2.2,
+      "h_index": 63,
+      "works_count": 986,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Arts and Humanities / Visual Arts and Performing Arts",
+        "Medicine / Rehabilitation",
+        "Engineering / Biomedical Engineering",
+        "Medicine / Orthopedics and Sports Medicine"
       ],
       "jcr_if": "1.5",
       "jcr_if5": "1.6",
@@ -582,13 +1113,29 @@
       "if_provider": "easyscholar"
     },
     {
-      "name": "Journal of Orthopaedic & Sports Physical Therapy",
+      "name": "Journal of Orthopaedic and Sports Physical Therapy",
       "aliases": [
         "J Orthop Sports Phys Ther",
-        "JOSPT"
+        "JOSPT",
+        "Journal of Orthopaedic & Sports Physical Therapy"
       ],
       "issn": [
-        "1938-1344"
+        "1938-1344",
+        "0190-6011"
+      ],
+      "publisher": "American Physical Therapy Association",
+      "openalex_id": "S7609525",
+      "openalex_2yr": 6.09,
+      "h_index": 226,
+      "works_count": 4721,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Engineering / Biomedical Engineering",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Medicine / Surgery",
+        "Medicine / Orthopedics and Sports Medicine"
       ],
       "sjr": 1.794,
       "sjr_quartile": "Q1",
@@ -609,38 +1156,29 @@
       "if_provider": "easyscholar"
     },
     {
-      "name": "Journal of Sport and Health Science",
-      "aliases": [
-        "JSHS"
-      ],
-      "issn": [
-        "2213-2961"
-      ],
-      "sjr": 3.715,
-      "sjr_quartile": "Q1",
-      "sjr_categories": {
-        "Orthopedics and Sports Medicine": "Q1",
-        "Physical Therapy, Sports Therapy and Rehabilitation": "Q1"
-      },
-      "cite_doc_2y": 9.59,
-      "jcr_if": "13.1",
-      "jcr_if5": "13.3",
-      "jcr_quartile": "Q1",
-      "jci": "3.60",
-      "cas_tier": "医学1区",
-      "cas_tier_small": "酒店、休闲、体育与旅游1区/运动科学1区",
-      "cas_top": "医学TOP",
-      "esi": "临床医学",
-      "jcr_year": "2024",
-      "if_provider": "easyscholar"
-    },
-    {
       "name": "Journal of Sports Sciences",
       "aliases": [
         "J Sports Sci"
       ],
       "issn": [
-        "1466-447X"
+        "1466-447X",
+        "0264-0414"
+      ],
+      "publisher": "Taylor & Francis",
+      "openalex_id": "S95965737",
+      "openalex_2yr": 4.26,
+      "h_index": 267,
+      "works_count": 7328,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Psychology / Developmental and Educational Psychology",
+        "Medicine / Physiology (medical)",
+        "Engineering / Biomedical Engineering",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation"
       ],
       "sjr": 1.018,
       "sjr_quartile": "Q1",
@@ -661,10 +1199,71 @@
       "if_provider": "easyscholar"
     },
     {
+      "name": "Journal of sport and health science/Journal of Sport and Health Science",
+      "aliases": [
+        "JSHS",
+        "Journal of Sport and Health Science",
+        "运动与健康科学：英文版"
+      ],
+      "issn": [
+        "2213-2961",
+        "2095-2546"
+      ],
+      "publisher": "Elsevier BV",
+      "openalex_id": "S2485047394",
+      "openalex_2yr": 10.63,
+      "h_index": 127,
+      "works_count": 1267,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Medicine / Physiology (medical)",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Engineering / Biomedical Engineering"
+      ],
+      "sjr": 3.715,
+      "sjr_quartile": "Q1",
+      "sjr_categories": {
+        "Orthopedics and Sports Medicine": "Q1",
+        "Physical Therapy, Sports Therapy and Rehabilitation": "Q1"
+      },
+      "cite_doc_2y": 9.59,
+      "jcr_if": "13.1",
+      "jcr_if5": "13.3",
+      "jcr_quartile": "Q1",
+      "jci": "3.60",
+      "cas_tier": "医学1区",
+      "cas_tier_small": "酒店、休闲、体育与旅游1区/运动科学1区",
+      "cas_top": "医学TOP",
+      "esi": "临床医学",
+      "jcr_year": "2024",
+      "if_provider": "easyscholar"
+    },
+    {
       "name": "Journal of the International Society of Sports Nutrition",
-      "aliases": [],
+      "aliases": [
+        "J Int Soc Sports Nutr",
+        "JISSN",
+        "Sports nutrition review journal"
+      ],
       "issn": [
         "1550-2783"
+      ],
+      "publisher": "Taylor & Francis",
+      "openalex_id": "S3207227496",
+      "openalex_2yr": 7.7,
+      "h_index": 113,
+      "works_count": 1548,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Nursing / Nutrition and Dietetics",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Medicine / Pharmacology (medical)"
       ],
       "jcr_if": "4.9",
       "jcr_if5": "5.5",
@@ -677,12 +1276,29 @@
       "if_provider": "easyscholar"
     },
     {
-      "name": "Knee Surgery, Sports Traumatology, Arthroscopy",
+      "name": "Knee Surgery Sports Traumatology Arthroscopy",
       "aliases": [
-        "KSSTA"
+        "KSSTA",
+        "Knee Surgery, Sports Traumatology, Arthroscopy",
+        "Knee surgery, sports traumatology, arthroscopy (Print)"
       ],
       "issn": [
-        "0942-2056"
+        "0942-2056",
+        "1433-7347"
+      ],
+      "publisher": "Wiley",
+      "openalex_id": "S51654951",
+      "openalex_2yr": 5.77,
+      "h_index": 211,
+      "works_count": 10463,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Surgery",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Engineering / Biomedical Engineering",
+        "Medicine / Rheumatology"
       ],
       "sjr": 1.998,
       "sjr_quartile": "Q1",
@@ -706,7 +1322,22 @@
       "name": "Medicine",
       "aliases": [],
       "issn": [
-        "0025-7974"
+        "0025-7974",
+        "1536-5964"
+      ],
+      "publisher": "Wolters Kluwer",
+      "openalex_id": "S28966261",
+      "openalex_2yr": 3.04,
+      "h_index": 303,
+      "works_count": 52726,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Biochemistry, Genetics and Molecular Biology / Genetics",
+        "Medicine / Complementary and alternative medicine",
+        "Medicine / Anesthesiology and Pain Medicine",
+        "Medicine / Oncology"
       ],
       "jcr_if": "2.0",
       "jcr_if5": "2.1",
@@ -723,10 +1354,28 @@
       "aliases": [
         "MSSE",
         "Med Sci Sports Exerc",
-        "Medicine and Science in Sports and Exercise"
+        "Medicine & science in sports & exercise",
+        "Medicine and Science in Sports and Exercise",
+        "Medicine and science in sports and exercise"
       ],
       "issn": [
-        "1530-0315"
+        "1530-0315",
+        "0195-9131"
+      ],
+      "publisher": "Lippincott Williams & Wilkins",
+      "openalex_id": "S14544163",
+      "openalex_2yr": 0.45,
+      "h_index": 405,
+      "works_count": 94327,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Physiology (medical)",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Engineering / Biomedical Engineering",
+        "Nursing / Nutrition and Dietetics"
       ],
       "sjr": 1.481,
       "sjr_quartile": "Q1",
@@ -752,6 +1401,22 @@
       "aliases": [],
       "issn": [
         "2583-1194"
+      ],
+      "publisher": "",
+      "openalex_id": "S4386622127",
+      "openalex_2yr": 2.38,
+      "h_index": 15,
+      "works_count": 2889,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Agricultural and Biological Sciences / Plant Science",
+        "Agricultural and Biological Sciences / Food Science",
+        "Health Professions / Health Information Management",
+        "Pharmacology, Toxicology and Pharmaceutics / Drug Discovery",
+        "Medicine / Endocrinology, Diabetes and Metabolism",
+        "Medicine / Health Informatics"
       ]
     },
     {
@@ -776,6 +1441,19 @@
       "issn": [
         "2325-9671"
       ],
+      "publisher": "SAGE Publishing",
+      "openalex_id": "S2755168269",
+      "openalex_2yr": 1.95,
+      "h_index": 102,
+      "works_count": 10166,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Surgery",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Engineering / Biomedical Engineering"
+      ],
       "sjr": 1.148,
       "sjr_quartile": "Q1",
       "sjr_categories": {
@@ -794,9 +1472,25 @@
     },
     {
       "name": "PLoS ONE",
-      "aliases": [],
+      "aliases": [
+        "PLoS 1",
+        "Public Library of Science one"
+      ],
       "issn": [
         "1932-6203"
+      ],
+      "publisher": "Public Library of Science",
+      "openalex_id": "S202381698",
+      "openalex_2yr": 4.41,
+      "h_index": 659,
+      "works_count": 345216,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Infectious Diseases",
+        "Biochemistry, Genetics and Molecular Biology / Genetics",
+        "Biochemistry, Genetics and Molecular Biology / Molecular Biology"
       ],
       "jcr_if": "2.8",
       "jcr_if5": "3.3",
@@ -814,6 +1508,19 @@
       "issn": [
         "2304-6732"
       ],
+      "publisher": "Multidisciplinary Digital Publishing Institute",
+      "openalex_id": "S2738274844",
+      "openalex_2yr": 2.69,
+      "h_index": 66,
+      "works_count": 7132,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Materials Science / Electronic, Optical and Magnetic Materials",
+        "Engineering / Electrical and Electronic Engineering",
+        "Physics and Astronomy / Atomic and Molecular Physics, and Optics"
+      ],
       "jcr_if": "2.1",
       "jcr_if5": "2.1",
       "jcr_quartile": "Q3",
@@ -826,9 +1533,27 @@
     },
     {
       "name": "Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies",
-      "aliases": [],
+      "aliases": [
+        "ACM IMWUT",
+        "IMWUT",
+        "Proceedings of the Association for Computing Machinery on interactive, mobile, wearable and ubiquitous technologies"
+      ],
       "issn": [
         "2474-9567"
+      ],
+      "publisher": "Association for Computing Machinery",
+      "openalex_id": "S4210219751",
+      "openalex_2yr": 9.68,
+      "h_index": 111,
+      "works_count": 1977,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Computer Science / Computer Vision and Pattern Recognition",
+        "Computer Science / Human-Computer Interaction",
+        "Engineering / Biomedical Engineering",
+        "Engineering / Electrical and Electronic Engineering"
       ],
       "cas_tier": "计算机科学3区",
       "cas_tier_small": "工程：电子与电气3区/电信学3区/计算机：信息系统4区",
@@ -836,13 +1561,73 @@
       "if_provider": "easyscholar"
     },
     {
-      "name": "Scandinavian Journal of Medicine & Science in Sports",
+      "name": "Quality in Sport",
+      "issn": [
+        "2450-3118"
+      ],
+      "aliases": [],
+      "publisher": "Kazimierz Wielki University in Bydgoszcz",
+      "openalex_2yr": 0.7,
+      "h_index": 15,
+      "works_count": 3080,
+      "is_oa": true,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Biochemistry, Genetics and Molecular Biology / Molecular Biology"
+      ]
+    },
+    {
+      "name": "Research in Sports Science",
+      "issn": [
+        "2687-3907"
+      ],
+      "aliases": [],
+      "publisher": "AVES Yayincilik",
+      "openalex_2yr": 0.62,
+      "h_index": 5,
+      "works_count": 206,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Psychology / Developmental and Educational Psychology",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Social Sciences / Education",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Psychology / Social Psychology"
+      ]
+    },
+    {
+      "name": "Scandinavian Journal of Medicine and Science in Sports",
       "aliases": [
         "SJMSS",
-        "Scand J Med Sci Sports"
+        "Scand J Med Sci Sports",
+        "Scandinavian Journal of Medicine & Science in Sports",
+        "Scandinavian journal of medicine and science in sports"
       ],
       "issn": [
-        "1600-0838"
+        "1600-0838",
+        "0905-7188"
+      ],
+      "publisher": "Wiley",
+      "openalex_id": "S199863227",
+      "openalex_2yr": 4.86,
+      "h_index": 225,
+      "works_count": 5298,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Engineering / Biomedical Engineering",
+        "Medicine / Surgery"
       ],
       "sjr": 1.525,
       "sjr_quartile": "Q1",
@@ -892,6 +1677,28 @@
       "if_provider": "easyscholar"
     },
     {
+      "name": "Sensor Review",
+      "issn": [
+        "0260-2288",
+        "1758-6828"
+      ],
+      "aliases": [],
+      "publisher": "Emerald Publishing Limited",
+      "openalex_2yr": 2.48,
+      "h_index": 66,
+      "works_count": 3690,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Physics and Astronomy / Instrumentation",
+        "Engineering / Industrial and Manufacturing Engineering",
+        "Engineering / Electrical and Electronic Engineering",
+        "Chemistry / Analytical Chemistry",
+        "Engineering / Control and Systems Engineering"
+      ]
+    },
+    {
       "name": "Sensors",
       "aliases": [],
       "issn": [],
@@ -910,6 +1717,21 @@
       "aliases": [],
       "issn": [
         "2075-4663"
+      ],
+      "publisher": "Multidisciplinary Digital Publishing Institute",
+      "openalex_id": "S4210234981",
+      "openalex_2yr": 6.07,
+      "h_index": 91,
+      "works_count": 2774,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Psychology / Developmental and Educational Psychology",
+        "Medicine / Physiology (medical)",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Medicine / Public Health, Environmental and Occupational Health"
       ],
       "sjr": 0.888,
       "sjr_quartile": "Q1",
@@ -933,7 +1755,22 @@
         "Sports Medicine (Auckland, N.Z.)"
       ],
       "issn": [
-        "0112-1642"
+        "0112-1642",
+        "1179-2035"
+      ],
+      "publisher": "Springer Science+Business Media",
+      "openalex_id": "S137994755",
+      "openalex_2yr": 14.7,
+      "h_index": 387,
+      "works_count": 4416,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Nursing / Nutrition and Dietetics"
       ],
       "sjr": 4.065,
       "sjr_quartile": "Q1",
@@ -961,7 +1798,23 @@
         "Sports Med Open"
       ],
       "issn": [
-        "2198-9761"
+        "2198-9761",
+        "2199-1170"
+      ],
+      "publisher": "Springer Nature",
+      "openalex_id": "S2736513330",
+      "openalex_2yr": 9.58,
+      "h_index": 100,
+      "works_count": 1149,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Psychology / Developmental and Educational Psychology",
+        "Engineering / Biomedical Engineering"
       ],
       "sjr": 2.015,
       "sjr_quartile": "Q1",
@@ -988,7 +1841,21 @@
         "American Journal of Sports Medicine"
       ],
       "issn": [
-        "0363-5465"
+        "0363-5465",
+        "1552-3365"
+      ],
+      "publisher": "SAGE Publishing",
+      "openalex_id": "S154904565",
+      "openalex_2yr": 5.37,
+      "h_index": 388,
+      "works_count": 12905,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Surgery",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Engineering / Biomedical Engineering"
       ],
       "sjr": 2.29,
       "sjr_quartile": "Q1",
@@ -1018,7 +1885,23 @@
         "Journal of Strength and Conditioning Research"
       ],
       "issn": [
-        "1064-8011"
+        "1064-8011",
+        "1533-4287"
+      ],
+      "publisher": "Lippincott Williams & Wilkins",
+      "openalex_id": "S150708336",
+      "openalex_2yr": 3.79,
+      "h_index": 274,
+      "works_count": 10182,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Engineering / Biomedical Engineering",
+        "Psychology / Developmental and Educational Psychology"
       ],
       "sjr": 1.217,
       "sjr_quartile": "Q1",
@@ -1038,6 +1921,29 @@
       "esi": "临床医学",
       "jcr_year": "2024",
       "if_provider": "easyscholar"
+    },
+    {
+      "name": "arXiv",
+      "issn": [
+        "2331-8422"
+      ],
+      "aliases": [
+        "ArXiv.org",
+        "arXiv (Cornell University)"
+      ],
+      "publisher": "arXiv",
+      "openalex_2yr": 5.84,
+      "h_index": 946,
+      "works_count": 943896,
+      "is_oa": true,
+      "in_doaj": false,
+      "is_preprint_server": true,
+      "topics": [
+        "Computer Science / Artificial Intelligence",
+        "Physics and Astronomy / Nuclear and High Energy Physics",
+        "Computer Science / Computer Vision and Pattern Recognition",
+        "Mathematics / Geometry and Topology"
+      ]
     }
   ],
   "unresolved": [
@@ -1045,25 +1951,14 @@
     "2026 systems technologies digital healthcare stdh",
     "advanced international journal research",
     "american journal ai cyber computing management",
-    "applied sciences",
-    "arxiv org",
     "current issues sport science ciss",
-    "ecs meeting abstracts",
-    "genetics molecular research",
     "gymnasium",
     "international conference bioinformatics computational biology",
-    "international journal anatomy radiology surgery",
     "international journal humanities social sciences development studies ijhsd",
-    "international journal innovative technologies social science",
-    "international journal multidisciplinary research",
-    "international journal physical education sports management yogic sciences",
     "mayo clinic proceedings digital health",
     "modern sport",
+    "pain joints spine",
     "proceedings 2025 2nd international conference sports technology performance analysis",
-    "quality sport",
-    "research sports science",
-    "scientific social research",
-    "sensor review",
     "social science reports"
   ]
 }
