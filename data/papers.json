@@ -1,6 +1,38 @@
 {
-  "last_updated": "2026-12-07",
+  "last_updated": "2026-12-08",
   "papers": [
+    {
+      "id": "b18e527f",
+      "title_en": "KineticsSense: A Multimodal Wearable Sensor Framework for Modeling Lower-Limb Motion Kinetics",
+      "title_zh": "",
+      "authors": [
+        "Wen-Bo Zhang",
+        "Chen-Xu Zhang",
+        "Yang Gao",
+        "Zhan-Ping Jin"
+      ],
+      "journal": "Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies",
+      "journal_issn": "2474-9567",
+      "year": 2025,
+      "date_added": "2026-12-08",
+      "category": "biomechanics",
+      "doi": "10.1145/3749462",
+      "impact_factor": "9.7",
+      "if_source": "OpenAlex 2年均被引",
+      "journal_tier": "工程：电子与电气3区/电信学3区/计算机：信息系统4区",
+      "evidence": "",
+      "citation_count": 7,
+      "is_open_access": false,
+      "pdf_url": "",
+      "tldr_en": "KineticsSense, a multimodal framework integrating inertial measurement units and plantar pressure data to predict lower-limb electromyography signals, captures the kinetics of human motion, enhances understanding of human motion dynamics and lays a foundation for advances in rehabilitation, sports science, and human-computer interaction.",
+      "tldr_zh": "",
+      "abstract_en": "Current human motion analysis primarily emphasizes kinematics, often neglecting underlying biomechanical factors such as muscle activation and force generation. This restricts a comprehensive understanding of movement mechanics, particularly in rehabilitation and sports science. To bridge this gap, we propose KineticsSense, a multimodal framework integrating inertial measurement units (IMUs) and plantar pressure data to predict lower-limb electromyography (EMG) signals, capturing the kinetics of human motion. By leveraging the complementary strengths of IMU-derived kinematic features and pressure-based ground reaction force estimations, KineticsSense provides a richer biomechanical representation beyond conventional kinematic analyses. Through extensive experiments covering a diverse range of lower-limb activities --- including walking, running, squats, and jumps --- we demonstrate the r",
+      "abstract_zh": "",
+      "keywords": [],
+      "fulltext_url": "https://doi.org/10.1145/3749462",
+      "fulltext_type": "doi",
+      "fulltext_label": "仅摘要"
+    },
     {
       "id": "74c37469",
       "title_en": "Clinical applications of wearable sensor-based gait analysis in athletes: a systematic review for injury prevention and rehabilitation",
@@ -15,7 +47,7 @@
       "journal": "BMC Sports Science Medicine and Rehabilitation",
       "journal_issn": "2052-1847",
       "year": 2026,
-      "date_added": "2026-12-07",
+      "date_added": "2026-12-08",
       "category": "biomechanics",
       "doi": "10.1186/s13102-026-01564-5",
       "impact_factor": "3.4",
@@ -30,12 +62,10 @@
       "abstract_en": "Gait analysis is fundamental for optimizing athletic performance and mitigating injury risks in sports medicine. While traditional laboratory assessments offer insights, the emergence of wearable sensor technology provides novel opportunities for objective, real-time gait evaluation in ecologically valid settings. This systematic review aims to (1) evaluate the clinical efficacy of wearable sensor–based gait analysis for injury prevention in athletes (2), examine its role in rehabilitation monitoring and clinical decision-making, and (3) identify methodological limitations and future research priorities required for standardized clinical integration. Adhering to PRISMA 2020 guidelines, a systematic search was conducted across MEDLINE, Web of Science, Scopus, and Embase from inception to May 31st, 2025. Studies investigating wearable sensor-based gait analysis in athletic populations for ",
       "abstract_zh": "",
       "keywords": [],
-      "fulltext_url": "https://europepmc.org/article/PMC/PMC12947451",
-      "fulltext_type": "pmc_xml",
-      "pmcid": "PMC12947451",
-      "pmid": "41620629",
-      "fulltext_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12947451/fullTextXML",
-      "fulltext_label": "全文 (结构化)"
+      "fulltext_url": "https://doi.org/10.1186/s13102-026-01564-5",
+      "fulltext_type": "oa_html",
+      "oa_license": "cc-by-nc-nd",
+      "fulltext_label": "HTML 全文"
     },
     {
       "id": "6e56d5e9",
@@ -51,7 +81,7 @@
       "journal": "Journal of the International Society of Sports Nutrition",
       "journal_issn": "1550-2783",
       "year": 2025,
-      "date_added": "2026-12-07",
+      "date_added": "2026-12-08",
       "category": "supplements",
       "doi": "10.1080/15502783.2025.2467909",
       "impact_factor": "4.9",
@@ -66,10 +96,12 @@
       "abstract_en": "ABSTRACT Following an extensive literature review, the International Society of Sports Nutrition (ISSN) has developed an official position on nutritional and weight cut strategies for combat sports. The type of combat sport, length of the fight camp, and time between weigh-in and competition are factors influencing nutritional and weight cut strategies. The following 16 points constitute the Position Statement of the Society; the Research Committee has approved them. 1. Combat sports have differing weight categories, official weigh-in times, and competition frequencies, influencing the nutritional and weight cut strategies for training and competition. 2. As the duration of a combat match increases, >4 min, contribution of the aerobic system can rise to >70%, yet anaerobic alactic pathways and anaerobic glycolytic pathways support high-output bursts. 3. During the off camp/general prepar",
       "abstract_zh": "",
       "keywords": [],
-      "fulltext_url": "https://doi.org/10.1080/15502783.2025.2467909",
-      "fulltext_type": "oa_html",
-      "oa_license": "cc-by",
-      "fulltext_label": "HTML 全文"
+      "fulltext_url": "https://europepmc.org/article/PMC/PMC11894756",
+      "fulltext_type": "pmc_xml",
+      "pmcid": "PMC11894756",
+      "pmid": "40059405",
+      "fulltext_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC11894756/fullTextXML",
+      "fulltext_label": "全文 (结构化)"
     },
     {
       "id": "c25614f6",
@@ -85,7 +117,7 @@
       "journal": "Journal of the International Society of Sports Nutrition",
       "journal_issn": "1550-2783",
       "year": 2026,
-      "date_added": "2026-12-07",
+      "date_added": "2026-12-08",
       "category": "supplements",
       "doi": "10.1080/15502783.2026.2630487",
       "impact_factor": "4.9",
@@ -100,12 +132,10 @@
       "abstract_en": "Abstract Background A growing body of evidence supports the use of supplements to enhance cycling performance through both direct and indirect mechanisms. Methods This review was informed by a structured literature search conducted in PubMed, Scopus and Web of Science for peer-reviewed studies published up to May 2025. Studies were included if they involved human participants, were published in English and evaluated outcomes related to endurance performance, recovery or physiological function. Results Direct enhancement with ergogenic supplements is primarily achieved via modulation of skeletal muscle energy metabolism. During exercise, adenosine triphosphate (ATP) resynthesis is driven by the phosphagen system, glycolysis, oxidative phosphorylation and beta-oxidation, with each system contributing according to the intensity and duration of the effort. Supplements such as beta-alanine, c",
       "abstract_zh": "",
       "keywords": [],
-      "fulltext_url": "https://europepmc.org/article/PMC/PMC12912213",
-      "fulltext_type": "pmc_xml",
-      "pmcid": "PMC12912213",
-      "pmid": "41685663",
-      "fulltext_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12912213/fullTextXML",
-      "fulltext_label": "全文 (结构化)"
+      "fulltext_url": "https://doi.org/10.1080/15502783.2026.2630487",
+      "fulltext_type": "oa_html",
+      "oa_license": "cc-by",
+      "fulltext_label": "HTML 全文"
     },
     {
       "id": "2575ea92",
@@ -121,7 +151,7 @@
       "journal": "Sports Medicine",
       "journal_issn": "0112-1642",
       "year": 2023,
-      "date_added": "2026-12-07",
+      "date_added": "2026-12-08",
       "category": "performance",
       "doi": "10.1007/s40279-023-01843-y",
       "impact_factor": "11.0",
@@ -136,10 +166,12 @@
       "abstract_en": "Background Eccentric resistance training is recognised as an effective stimulus for enhancing measures of muscular strength and power in adult populations; however, its value in youth athletes is currently not well understood. Objective The aim of this systematic review was to critically appraise the effects of eccentric resistance training on measures of physical performance (i.e. muscular strength, jump, sprint and change of direction) in youth athletes 18 years of age and under. Methods Original journal articles published between 1950 and June 2022 were retrieved from electronic search engines of PubMed, SPORTDiscus and Google Scholar’s advanced search option. Full journal articles investigating the acute and chronic effects of eccentric resistance training on measures of physical performance in youth athletes (i.e. a person 18 years of age or under who competes in sport) were include",
       "abstract_zh": "",
       "keywords": [],
-      "fulltext_url": "https://link.springer.com/content/pdf/10.1007/s40279-023-01843-y.pdf",
-      "fulltext_type": "oa_pdf",
-      "oa_license": "cc-by",
-      "fulltext_label": "PDF 全文"
+      "fulltext_url": "https://europepmc.org/article/PMC/PMC10185653",
+      "fulltext_type": "pmc_xml",
+      "pmcid": "PMC10185653",
+      "pmid": "37097414",
+      "fulltext_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10185653/fullTextXML",
+      "fulltext_label": "全文 (结构化)"
     },
     {
       "id": "6da7629b",
@@ -155,7 +187,7 @@
       "journal": "Frontiers in Nutrition",
       "journal_issn": "2296-861X",
       "year": 2025,
-      "date_added": "2026-12-07",
+      "date_added": "2026-12-08",
       "category": "supplements",
       "doi": "10.3389/fnut.2025.1636970",
       "impact_factor": "5.5",
@@ -176,39 +208,6 @@
       "pmid": "40717998",
       "fulltext_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12295849/fullTextXML",
       "fulltext_label": "全文 (结构化)"
-    },
-    {
-      "id": "ce012561",
-      "title_en": "The impact of microdosed plyometric training on speed and explosive abilities of football players during the pre-season",
-      "title_zh": "",
-      "authors": [
-        "Marián Škorik",
-        "Tomáš Kalina",
-        "M. Pupiš",
-        "Michal Hrubý"
-      ],
-      "journal": "BMC Sports Science Medicine and Rehabilitation",
-      "journal_issn": "2052-1847",
-      "year": 2026,
-      "date_added": "2026-12-07",
-      "category": "performance",
-      "doi": "10.1186/s13102-026-01556-5",
-      "impact_factor": "3.4",
-      "if_source": "JCR 2024",
-      "journal_tier": "康复医学2区/运动科学3区",
-      "evidence": "",
-      "citation_count": 4,
-      "is_open_access": true,
-      "pdf_url": "https://doi.org/10.1186/s13102-026-01556-5",
-      "tldr_en": "",
-      "tldr_zh": "",
-      "abstract_en": "Background Microdosed training distributes a given training stimulus into shorter, more frequent sessions. This study investigated whether a microdosed plyometric program produces similar adaptations to a traditional plyometric program when the total number of plyometric contacts is closely matched in elite youth football players. Methods In this quasi-experimental, two-group study, twenty-four elite U19 players were allocated to a traditional training group (TRG, n = 12, 2 sessions·week⁻¹, ~ 40 min·session⁻¹) or a microdosed group (MDG, n = 12, 3–4 sessions·week⁻¹, ~ 20 min·session⁻¹). Allocation was nonrandomized and matched on countermovement jump (CMJ) height and modified reactive strength index (RSI mod) from a drop jump (DJ), with standing broad jump (SBJ) used as a tiebreaker. Total plyometric contact volume was closely matched over an 8-week intervention. Primary outcomes were 30",
-      "abstract_zh": "",
-      "keywords": [],
-      "fulltext_url": "https://doi.org/10.1186/s13102-026-01556-5",
-      "fulltext_type": "oa_html",
-      "oa_license": "cc-by",
-      "fulltext_label": "HTML 全文"
     }
   ]
 }
