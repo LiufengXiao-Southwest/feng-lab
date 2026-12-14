@@ -1,36 +1,6 @@
 {
-  "last_updated": "2026-12-13",
+  "last_updated": "2026-12-14",
   "papers": [
-    {
-      "id": "6a0b9c13",
-      "title_en": "Olive-Derived Nutritional Interventions in Exercise: Effects on Performance, Fatigue, Recovery, and Muscle Adaptation—A Systematic Review",
-      "title_zh": "",
-      "authors": [
-        "Laura Gil-Caselles"
-      ],
-      "journal": "Nutrients",
-      "journal_issn": "",
-      "year": 2026,
-      "date_added": "2026-12-13",
-      "category": "supplements",
-      "doi": "10.3390/nu18213699",
-      "impact_factor": "5.8",
-      "if_source": "JCR 2024",
-      "journal_tier": "营养学2区",
-      "evidence": "review",
-      "citation_count": 0,
-      "is_open_access": true,
-      "pdf_url": "https://www.mdpi.com/2072-6643/18/21/3699/pdf",
-      "tldr_en": "The available evidence does not establish a common ergogenic effect across olive-derived products, and any potential benefit must be interpreted in relation to the specific formulation, dose, population, exercise context, and outcome assessed.",
-      "tldr_zh": "",
-      "abstract_en": "Background/Objectives: Olive-derived foods and bioactive compounds are increasingly investigated in sports nutrition, but their effects on exercise outcomes remain unclear. This systematic review evaluated randomized controlled evidence on olive-derived nutritional interventions in humans. Methods: MEDLINE/PubMed, Scopus, Web of Science Core Collection, SPORTDiscus, the Cochrane Central Register of Controlled Trials (CENTRAL), ClinicalTrials.gov, and the World Health Organization International Clinical Trials Registry Platform (WHO ICTRP) were searched from inception to 30 September 2026. Randomized controlled trials of orally administered olive-derived interventions in healthy participants undergoing exercise, training, or physical-function assessment were included. Risk of bias was assessed using the revised Cochrane Risk of Bias tool for randomized trials (RoB 2), with two assessments",
-      "abstract_zh": "",
-      "keywords": [],
-      "fulltext_url": "https://www.mdpi.com/2072-6643/18/21/3699/pdf",
-      "fulltext_type": "oa_pdf",
-      "oa_license": "cc-by",
-      "fulltext_label": "PDF 全文"
-    },
     {
       "id": "74c37469",
       "title_en": "Clinical applications of wearable sensor-based gait analysis in athletes: a systematic review for injury prevention and rehabilitation",
@@ -45,7 +15,7 @@
       "journal": "BMC Sports Science Medicine and Rehabilitation",
       "journal_issn": "2052-1847",
       "year": 2026,
-      "date_added": "2026-12-13",
+      "date_added": "2026-12-14",
       "category": "biomechanics",
       "doi": "10.1186/s13102-026-01564-5",
       "impact_factor": "3.4",
@@ -60,12 +30,10 @@
       "abstract_en": "Gait analysis is fundamental for optimizing athletic performance and mitigating injury risks in sports medicine. While traditional laboratory assessments offer insights, the emergence of wearable sensor technology provides novel opportunities for objective, real-time gait evaluation in ecologically valid settings. This systematic review aims to (1) evaluate the clinical efficacy of wearable sensor–based gait analysis for injury prevention in athletes (2), examine its role in rehabilitation monitoring and clinical decision-making, and (3) identify methodological limitations and future research priorities required for standardized clinical integration. Adhering to PRISMA 2020 guidelines, a systematic search was conducted across MEDLINE, Web of Science, Scopus, and Embase from inception to May 31st, 2025. Studies investigating wearable sensor-based gait analysis in athletic populations for ",
       "abstract_zh": "",
       "keywords": [],
-      "fulltext_url": "https://europepmc.org/article/PMC/PMC12947451",
-      "fulltext_type": "pmc_xml",
-      "pmcid": "PMC12947451",
-      "pmid": "41620629",
-      "fulltext_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12947451/fullTextXML",
-      "fulltext_label": "全文 (结构化)"
+      "fulltext_url": "https://doi.org/10.1186/s13102-026-01564-5",
+      "fulltext_type": "oa_html",
+      "oa_license": "cc-by-nc-nd",
+      "fulltext_label": "HTML 全文"
     },
     {
       "id": "6e56d5e9",
@@ -81,7 +49,7 @@
       "journal": "Journal of the International Society of Sports Nutrition",
       "journal_issn": "1550-2783",
       "year": 2025,
-      "date_added": "2026-12-13",
+      "date_added": "2026-12-14",
       "category": "supplements",
       "doi": "10.1080/15502783.2025.2467909",
       "impact_factor": "4.9",
@@ -115,7 +83,7 @@
       "journal": "Journal of the International Society of Sports Nutrition",
       "journal_issn": "1550-2783",
       "year": 2026,
-      "date_added": "2026-12-13",
+      "date_added": "2026-12-14",
       "category": "supplements",
       "doi": "10.1080/15502783.2026.2630487",
       "impact_factor": "4.9",
@@ -130,12 +98,10 @@
       "abstract_en": "Abstract Background A growing body of evidence supports the use of supplements to enhance cycling performance through both direct and indirect mechanisms. Methods This review was informed by a structured literature search conducted in PubMed, Scopus and Web of Science for peer-reviewed studies published up to May 2025. Studies were included if they involved human participants, were published in English and evaluated outcomes related to endurance performance, recovery or physiological function. Results Direct enhancement with ergogenic supplements is primarily achieved via modulation of skeletal muscle energy metabolism. During exercise, adenosine triphosphate (ATP) resynthesis is driven by the phosphagen system, glycolysis, oxidative phosphorylation and beta-oxidation, with each system contributing according to the intensity and duration of the effort. Supplements such as beta-alanine, c",
       "abstract_zh": "",
       "keywords": [],
-      "fulltext_url": "https://europepmc.org/article/PMC/PMC12912213",
-      "fulltext_type": "pmc_xml",
-      "pmcid": "PMC12912213",
-      "pmid": "41685663",
-      "fulltext_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12912213/fullTextXML",
-      "fulltext_label": "全文 (结构化)"
+      "fulltext_url": "https://doi.org/10.1080/15502783.2026.2630487",
+      "fulltext_type": "oa_html",
+      "oa_license": "cc-by",
+      "fulltext_label": "HTML 全文"
     },
     {
       "id": "2575ea92",
@@ -151,7 +117,7 @@
       "journal": "Sports Medicine",
       "journal_issn": "0112-1642",
       "year": 2023,
-      "date_added": "2026-12-13",
+      "date_added": "2026-12-14",
       "category": "performance",
       "doi": "10.1007/s40279-023-01843-y",
       "impact_factor": "11.0",
@@ -166,12 +132,10 @@
       "abstract_en": "Background Eccentric resistance training is recognised as an effective stimulus for enhancing measures of muscular strength and power in adult populations; however, its value in youth athletes is currently not well understood. Objective The aim of this systematic review was to critically appraise the effects of eccentric resistance training on measures of physical performance (i.e. muscular strength, jump, sprint and change of direction) in youth athletes 18 years of age and under. Methods Original journal articles published between 1950 and June 2022 were retrieved from electronic search engines of PubMed, SPORTDiscus and Google Scholar’s advanced search option. Full journal articles investigating the acute and chronic effects of eccentric resistance training on measures of physical performance in youth athletes (i.e. a person 18 years of age or under who competes in sport) were include",
       "abstract_zh": "",
       "keywords": [],
-      "fulltext_url": "https://europepmc.org/article/PMC/PMC10185653",
-      "fulltext_type": "pmc_xml",
-      "pmcid": "PMC10185653",
-      "pmid": "37097414",
-      "fulltext_xml": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC10185653/fullTextXML",
-      "fulltext_label": "全文 (结构化)"
+      "fulltext_url": "https://link.springer.com/content/pdf/10.1007/s40279-023-01843-y.pdf",
+      "fulltext_type": "oa_pdf",
+      "oa_license": "cc-by",
+      "fulltext_label": "PDF 全文"
     },
     {
       "id": "6da7629b",
@@ -187,7 +151,7 @@
       "journal": "Frontiers in Nutrition",
       "journal_issn": "2296-861X",
       "year": 2025,
-      "date_added": "2026-12-13",
+      "date_added": "2026-12-14",
       "category": "supplements",
       "doi": "10.3389/fnut.2025.1636970",
       "impact_factor": "5.5",
@@ -206,6 +170,39 @@
       "fulltext_type": "oa_pdf",
       "oa_license": "cc-by",
       "fulltext_label": "PDF 全文"
+    },
+    {
+      "id": "a6ecd898",
+      "title_en": "Effects of high-intensity interval training on aerobic and anaerobic capacity in olympic combat sports: a systematic review and meta-analysis",
+      "title_zh": "",
+      "authors": [
+        "Feng-Shan Yue",
+        "Yu-Yan Wang",
+        "He-Cheng Yang",
+        "Xiao-Lei Zhang"
+      ],
+      "journal": "Frontiers in Physiology",
+      "journal_issn": "1664-042X",
+      "year": 2025,
+      "date_added": "2026-12-14",
+      "category": "performance",
+      "doi": "10.3389/fphys.2025.1576676",
+      "impact_factor": "4.3",
+      "if_source": "JCR 2024",
+      "journal_tier": "生理学2区",
+      "evidence": "review",
+      "citation_count": 16,
+      "is_open_access": true,
+      "pdf_url": "https://doi.org/10.3389/fphys.2025.1576676",
+      "tldr_en": "HIIT, whether performed through running or sport-specific techniques, appears to effectively enhance both aerobic and anaerobic performance in athletes participating in Olympic combat sports, and could contribute to better overall performance.",
+      "tldr_zh": "",
+      "abstract_en": "This study aimed to summarize the findings of research comparing the effects of high-intensity interval training (HIIT) with active controls (alternative training methods) and passive controls (no exercise intervention) on aerobic and anaerobic performance in male and female athletes engaged in Olympic combat sports. Using the PICOS framework, the study included original research on healthy, trained male and female athletes in Olympic combat sports. These studies compared HIIT interventions (lasting at least 4 weeks) with control groups, focusing on aerobic and anaerobic performance outcomes. Studies that measured other fitness parameters, had non-randomized designs, or involved mixed interventions were excluded. A database search was conducted on February 1, 2025, through PubMed, Scopus, and Web of Science. Study quality and risk of bias were assessed using the Physiotherapy Evidence Da",
+      "abstract_zh": "",
+      "keywords": [],
+      "fulltext_url": "https://doi.org/10.3389/fphys.2025.1576676",
+      "fulltext_type": "oa_html",
+      "oa_license": "cc-by",
+      "fulltext_label": "HTML 全文"
     }
   ]
 }
