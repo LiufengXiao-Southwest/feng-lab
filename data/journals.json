@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "jcr_year": "2024",
   "sources": {
     "easyscholar": "easyscholar.cc — JCR impact factor, JCR quartile, CAS tiers; refreshed every run",
@@ -13,6 +13,7 @@
     {
       "name": "Annals of Biomedical Engineering",
       "aliases": [
+        "Ann Biomed Eng",
         "Annals of biomedical engineering (Online)",
         "Annals of biomedical engineering (Print)"
       ],
@@ -23,7 +24,7 @@
       ],
       "publisher": "Springer Science+Business Media",
       "openalex_id": "S141152059",
-      "openalex_2yr": 6.7,
+      "openalex_2yr": 6.71,
       "h_index": 214,
       "works_count": 8056,
       "is_oa": false,
@@ -52,12 +53,13 @@
       ],
       "aliases": [
         "Applied Sciences (Switzerland)",
-        "Applied Sciences (Web)"
+        "Applied Sciences (Web)",
+        "Appl Sci (Basel)"
       ],
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "openalex_2yr": 5.01,
       "h_index": 275,
-      "works_count": 95852,
+      "works_count": 95889,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -90,6 +92,7 @@
     {
       "name": "BMC Sports Science Medicine and Rehabilitation",
       "aliases": [
+        "BMC Sports Sci Med Rehabil",
         "BioMed Central sports science, medicine and rehabilitation",
         "Sports science, medicine & rehabilitation"
       ],
@@ -100,7 +103,7 @@
       "openalex_id": "S4210191135",
       "openalex_2yr": 6.21,
       "h_index": 77,
-      "works_count": 2425,
+      "works_count": 2427,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -183,6 +186,7 @@
         "Applied physiology (2000. Print)",
         "EJAP",
         "Eur J Appl Physiol",
+        "Int Z Angew Physiol",
         "Internationale Zeitschrift für Angewandte Physiologie Einschliesslich Arbeitsphysiologie"
       ],
       "issn": [
@@ -226,7 +230,8 @@
     {
       "name": "European Journal of Sport Science",
       "aliases": [
-        "EJSS"
+        "EJSS",
+        "Eur J Sport Sci"
       ],
       "issn": [
         "1746-1391",
@@ -234,9 +239,9 @@
       ],
       "publisher": "Wiley",
       "openalex_id": "S18135458",
-      "openalex_2yr": 4.22,
+      "openalex_2yr": 4.24,
       "h_index": 139,
-      "works_count": 2822,
+      "works_count": 2823,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -269,6 +274,7 @@
     {
       "name": "European journal of medical research",
       "aliases": [
+        "Eur J Med Res",
         "European journal of medical research (Print)"
       ],
       "issn": [
@@ -279,7 +285,7 @@
       "openalex_id": "S64516541",
       "openalex_2yr": 6.46,
       "h_index": 90,
-      "works_count": 5939,
+      "works_count": 5948,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -364,15 +370,17 @@
     },
     {
       "name": "Frontiers in Nutrition",
-      "aliases": [],
+      "aliases": [
+        "Front Nutr"
+      ],
       "issn": [
         "2296-861X"
       ],
       "publisher": "Frontiers Media",
       "openalex_id": "S2596909297",
-      "openalex_2yr": 6.97,
+      "openalex_2yr": 6.98,
       "h_index": 180,
-      "works_count": 15824,
+      "works_count": 15857,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -397,6 +405,7 @@
     {
       "name": "Frontiers in Physiology",
       "aliases": [
+        "Front Physiol",
         "Frontiers in Physiology (Web)"
       ],
       "issn": [
@@ -406,7 +415,7 @@
       "openalex_id": "S52732750",
       "openalex_2yr": 5.35,
       "h_index": 252,
-      "works_count": 20637,
+      "works_count": 20647,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -428,15 +437,17 @@
     },
     {
       "name": "Frontiers in Sports and Active Living",
-      "aliases": [],
+      "aliases": [
+        "Front Sports Act Living"
+      ],
       "issn": [
         "2624-9367"
       ],
       "publisher": "Frontiers Media",
       "openalex_id": "S4210180255",
-      "openalex_2yr": 4.78,
+      "openalex_2yr": 4.79,
       "h_index": 78,
-      "works_count": 4291,
+      "works_count": 4301,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -480,7 +491,7 @@
       "openalex_id": "S156006901",
       "openalex_2yr": 1.73,
       "h_index": 248,
-      "works_count": 14482,
+      "works_count": 14485,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -515,11 +526,13 @@
       "issn": [
         "1676-5680"
       ],
-      "aliases": [],
+      "aliases": [
+        "Genet Mol Res"
+      ],
       "publisher": "Research Foundation of Ribeirão Preto",
       "openalex_2yr": 0.61,
       "h_index": 77,
-      "works_count": 10233,
+      "works_count": 10234,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -541,9 +554,9 @@
       ],
       "publisher": "Institute of Electrical and Electronics Engineers",
       "openalex_id": "S2495854775",
-      "openalex_2yr": 9.04,
+      "openalex_2yr": 9.03,
       "h_index": 185,
-      "works_count": 6962,
+      "works_count": 6965,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -579,7 +592,7 @@
       "publisher": "",
       "openalex_2yr": 0.66,
       "h_index": 42,
-      "works_count": 36160,
+      "works_count": 36193,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -596,7 +609,8 @@
       "name": "International Journal of Advanced Robotic Systems",
       "aliases": [
         "ARS",
-        "ARS online"
+        "ARS online",
+        "Int J Adv Robot Syst"
       ],
       "issn": [
         "1729-8806",
@@ -606,7 +620,7 @@
       "openalex_id": "S169266912",
       "openalex_2yr": 2.46,
       "h_index": 91,
-      "works_count": 3158,
+      "works_count": 3159,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -660,7 +674,7 @@
       "publisher": "RS Global (Poland)",
       "openalex_2yr": 0.76,
       "h_index": 15,
-      "works_count": 3394,
+      "works_count": 3396,
       "is_oa": true,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -700,6 +714,7 @@
       "name": "International Journal of Sport Nutrition and Exercise Metabolism",
       "aliases": [
         "IJSNEM",
+        "Int J Sport Nutr Exerc Metab",
         "Sport nutrition and exercise metabolism"
       ],
       "issn": [
@@ -750,7 +765,7 @@
       ],
       "publisher": "Thieme Medical Publishers (Germany)",
       "openalex_id": "S26699211",
-      "openalex_2yr": 3.29,
+      "openalex_2yr": 3.3,
       "h_index": 214,
       "works_count": 6040,
       "is_oa": false,
@@ -783,7 +798,8 @@
     {
       "name": "International Journal of Sports Physiology and Performance",
       "aliases": [
-        "IJSPP"
+        "IJSPP",
+        "Int J Sports Physiol Perform"
       ],
       "issn": [
         "1555-0265",
@@ -791,9 +807,9 @@
       ],
       "publisher": "Human Kinetics",
       "openalex_id": "S2502187214",
-      "openalex_2yr": 4.3,
+      "openalex_2yr": 4.31,
       "h_index": 155,
-      "works_count": 3280,
+      "works_count": 3281,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -859,7 +875,7 @@
       "openalex_id": "S2764567295",
       "openalex_2yr": 3.98,
       "h_index": 66,
-      "works_count": 1168,
+      "works_count": 1169,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -885,6 +901,7 @@
     {
       "name": "Journal of Applied Biomechanics",
       "aliases": [
+        "J Appl Biomech",
         "JAB"
       ],
       "issn": [
@@ -927,6 +944,7 @@
     {
       "name": "Journal of Athletic Training",
       "aliases": [
+        "J Athl Train",
         "JAT"
       ],
       "issn": [
@@ -935,7 +953,7 @@
       ],
       "publisher": "National Athletic Trainers' Association",
       "openalex_id": "S143305869",
-      "openalex_2yr": 3.24,
+      "openalex_2yr": 3.23,
       "h_index": 158,
       "works_count": 2585,
       "is_oa": true,
@@ -980,7 +998,7 @@
       "openalex_id": "S181675524",
       "openalex_2yr": 3.73,
       "h_index": 360,
-      "works_count": 24610,
+      "works_count": 24613,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1028,6 +1046,7 @@
       "aliases": [
         "Dance medicine & science",
         "Dance medicine and science",
+        "J Dance Med Sci",
         "Journal of dance medicine and science"
       ],
       "issn": [
@@ -1036,9 +1055,9 @@
       ],
       "publisher": "SAGE Publishing",
       "openalex_id": "S2764821434",
-      "openalex_2yr": 2.12,
+      "openalex_2yr": 2.16,
       "h_index": 64,
-      "works_count": 983,
+      "works_count": 984,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1133,6 +1152,7 @@
     {
       "name": "Journal of Sport and Health Science",
       "aliases": [
+        "J Sport Health Sci",
         "JSHS",
         "运动与健康科学：英文版"
       ],
@@ -1142,7 +1162,7 @@
       ],
       "publisher": "Elsevier BV",
       "openalex_id": "S2485047394",
-      "openalex_2yr": 10.8,
+      "openalex_2yr": 10.82,
       "h_index": 125,
       "works_count": 1274,
       "is_oa": true,
@@ -1183,9 +1203,9 @@
       ],
       "publisher": "Taylor & Francis",
       "openalex_id": "S95965737",
-      "openalex_2yr": 4.33,
+      "openalex_2yr": 4.34,
       "h_index": 270,
-      "works_count": 7312,
+      "works_count": 7313,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1229,7 +1249,7 @@
       "openalex_id": "S3207227496",
       "openalex_2yr": 7.75,
       "h_index": 114,
-      "works_count": 1588,
+      "works_count": 1589,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -1253,6 +1273,7 @@
       "name": "Knee Surgery Sports Traumatology Arthroscopy",
       "aliases": [
         "KSSTA",
+        "Knee Surg Sports Traumatol Arthrosc",
         "Knee Surgery, Sports Traumatology, Arthroscopy",
         "Knee surgery, sports traumatology, arthroscopy (Print)"
       ],
@@ -1264,7 +1285,7 @@
       "openalex_id": "S51654951",
       "openalex_2yr": 5.95,
       "h_index": 213,
-      "works_count": 10224,
+      "works_count": 10225,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1294,7 +1315,9 @@
     },
     {
       "name": "Medicine",
-      "aliases": [],
+      "aliases": [
+        "Medicine (Baltimore)"
+      ],
       "issn": [
         "0025-7974",
         "1536-5964"
@@ -1410,7 +1433,8 @@
     {
       "name": "Orthopaedic Journal of Sports Medicine",
       "aliases": [
-        "OJSM"
+        "OJSM",
+        "Orthop J Sports Med"
       ],
       "issn": [
         "2325-9671"
@@ -1419,7 +1443,7 @@
       "openalex_id": "S2755168269",
       "openalex_2yr": 1.96,
       "h_index": 102,
-      "works_count": 10186,
+      "works_count": 10188,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -1457,7 +1481,7 @@
       "openalex_id": "S202381698",
       "openalex_2yr": 4.46,
       "h_index": 652,
-      "works_count": 345580,
+      "works_count": 345627,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -1486,7 +1510,7 @@
       "openalex_id": "S2738274844",
       "openalex_2yr": 2.72,
       "h_index": 67,
-      "works_count": 7196,
+      "works_count": 7200,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -1510,6 +1534,7 @@
       "aliases": [
         "ACM IMWUT",
         "IMWUT",
+        "Proc ACM Interact Mob Wearable Ubiquitous Technol",
         "Proceedings of the Association for Computing Machinery on interactive, mobile, wearable and ubiquitous technologies"
       ],
       "issn": [
@@ -1660,7 +1685,7 @@
       "publisher": "Emerald Publishing Limited",
       "openalex_2yr": 2.48,
       "h_index": 66,
-      "works_count": 3699,
+      "works_count": 3700,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1687,15 +1712,17 @@
     },
     {
       "name": "Sports",
-      "aliases": [],
+      "aliases": [
+        "Sports (Basel)"
+      ],
       "issn": [
         "2075-4663"
       ],
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "openalex_id": "S4210234981",
-      "openalex_2yr": 6.2,
+      "openalex_2yr": 6.21,
       "h_index": 93,
-      "works_count": 2830,
+      "works_count": 2831,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -1733,9 +1760,9 @@
       ],
       "publisher": "Springer Science+Business Media",
       "openalex_id": "S137994755",
-      "openalex_2yr": 14.87,
+      "openalex_2yr": 14.89,
       "h_index": 391,
-      "works_count": 4427,
+      "works_count": 4429,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1778,7 +1805,7 @@
       "openalex_id": "S2736513330",
       "openalex_2yr": 9.75,
       "h_index": 100,
-      "works_count": 1161,
+      "works_count": 1163,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -1820,7 +1847,7 @@
       "publisher": "SAGE Publishing",
       "openalex_id": "S154904565",
       "openalex_2yr": 5.41,
-      "h_index": 390,
+      "h_index": 389,
       "works_count": 12917,
       "is_oa": false,
       "in_doaj": false,
@@ -1865,7 +1892,7 @@
       "openalex_id": "S150708336",
       "openalex_2yr": 3.85,
       "h_index": 281,
-      "works_count": 10176,
+      "works_count": 10177,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1907,7 +1934,7 @@
       "publisher": "arXiv",
       "openalex_2yr": 5.77,
       "h_index": 938,
-      "works_count": 909193,
+      "works_count": 910625,
       "is_oa": true,
       "in_doaj": false,
       "is_preprint_server": true,
