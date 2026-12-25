@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "jcr_year": "2024",
   "sources": {
     "easyscholar": "easyscholar.cc — JCR impact factor, JCR quartile, CAS tiers; refreshed every run",
@@ -8,8 +8,30 @@
     "openalex": "api.openalex.org — names, ISSNs, h-index, OA status; refreshed every run"
   },
   "attribution": "SCImago, (n.d.). SJR — SCImago Journal & Country Rank [Portal]. Powered by Scopus.",
-  "count": 62,
+  "count": 64,
   "journals": [
+    {
+      "name": "ACTIVE: Journal of Physical Education, Sport, Health and Recreation",
+      "issn": [
+        "2252-6773",
+        "2460-724X"
+      ],
+      "aliases": [
+        "Journal of physical education, sport, health and recreation"
+      ],
+      "publisher": "State University of Semarang",
+      "openalex_2yr": 1.25,
+      "h_index": 22,
+      "works_count": 1008,
+      "is_oa": true,
+      "in_doaj": true,
+      "is_preprint_server": false,
+      "topics": [
+        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
+        "Social Sciences / Education",
+        "Medicine / Orthopedics and Sports Medicine"
+      ]
+    },
     {
       "name": "Annals of Biomedical Engineering",
       "aliases": [
@@ -59,7 +81,7 @@
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "openalex_2yr": 5.08,
       "h_index": 278,
-      "works_count": 96103,
+      "works_count": 96105,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -149,7 +171,7 @@
       "openalex_id": "S136578784",
       "openalex_2yr": 5.17,
       "h_index": 363,
-      "works_count": 13952,
+      "works_count": 13961,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -179,6 +201,31 @@
       "esi": "临床医学",
       "jcr_year": "2024",
       "if_provider": "easyscholar"
+    },
+    {
+      "name": "ECS Meeting Abstracts",
+      "issn": [
+        "1091-8213",
+        "2151-2035",
+        "2151-2043",
+        "2152-8365"
+      ],
+      "aliases": [
+        "ECS meeting"
+      ],
+      "publisher": "Institute of Physics",
+      "openalex_2yr": 0.12,
+      "h_index": 24,
+      "works_count": 106932,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Engineering / Electrical and Electronic Engineering",
+        "Energy / Renewable Energy, Sustainability and the Environment",
+        "Engineering / Automotive Engineering",
+        "Materials Science / Materials Chemistry"
+      ]
     },
     {
       "name": "European Journal of Applied Physiology",
@@ -285,7 +332,7 @@
       "publisher": "BioMed Central",
       "openalex_id": "S64516541",
       "openalex_2yr": 6.53,
-      "h_index": 91,
+      "h_index": 92,
       "works_count": 5996,
       "is_oa": true,
       "in_doaj": true,
@@ -381,7 +428,7 @@
       "openalex_id": "S2596909297",
       "openalex_2yr": 7.06,
       "h_index": 181,
-      "works_count": 15916,
+      "works_count": 15949,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -414,9 +461,9 @@
       ],
       "publisher": "Frontiers Media",
       "openalex_id": "S52732750",
-      "openalex_2yr": 5.41,
+      "openalex_2yr": 5.42,
       "h_index": 253,
-      "works_count": 20695,
+      "works_count": 20717,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -448,7 +495,7 @@
       "openalex_id": "S4210180255",
       "openalex_2yr": 4.88,
       "h_index": 78,
-      "works_count": 4321,
+      "works_count": 4334,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -490,9 +537,9 @@
       ],
       "publisher": "Elsevier BV",
       "openalex_id": "S156006901",
-      "openalex_2yr": 1.74,
+      "openalex_2yr": 1.75,
       "h_index": 250,
-      "works_count": 14490,
+      "works_count": 14491,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -533,7 +580,7 @@
       "publisher": "Research Foundation of Ribeirão Preto",
       "openalex_2yr": 0.62,
       "h_index": 77,
-      "works_count": 10249,
+      "works_count": 10251,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -557,7 +604,7 @@
       "openalex_id": "S2495854775",
       "openalex_2yr": 9.09,
       "h_index": 186,
-      "works_count": 6978,
+      "works_count": 6993,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -580,30 +627,6 @@
       "if_provider": "easyscholar"
     },
     {
-      "name": "Indian Journal of Physiotherapy and Occupational Therapy - An International Journal",
-      "issn": [
-        "0973-5674",
-        "0973-5666"
-      ],
-      "aliases": [
-        "Indian journal of physiothérapie & occupationnel theraphy (Online)",
-        "Indian J Physiother Occup Ther"
-      ],
-      "publisher": "Institute of Medico-legal Publications Private Limited",
-      "openalex_2yr": 0.71,
-      "h_index": 21,
-      "works_count": 2678,
-      "is_oa": false,
-      "in_doaj": false,
-      "is_preprint_server": false,
-      "topics": [
-        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
-        "Medicine / Rehabilitation",
-        "Engineering / Biomedical Engineering",
-        "Social Sciences / Human Factors and Ergonomics"
-      ]
-    },
-    {
       "name": "Inf.",
       "aliases": [],
       "issn": []
@@ -617,7 +640,7 @@
       "publisher": "",
       "openalex_2yr": 0.7,
       "h_index": 43,
-      "works_count": 36330,
+      "works_count": 36352,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -721,7 +744,7 @@
       "publisher": "RS Global (Poland)",
       "openalex_2yr": 0.78,
       "h_index": 15,
-      "works_count": 3409,
+      "works_count": 3417,
       "is_oa": true,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -732,29 +755,6 @@
         "Medicine / Endocrinology, Diabetes and Metabolism",
         "Psychology / Experimental and Cognitive Psychology",
         "Health Professions / General Health Professions"
-      ]
-    },
-    {
-      "name": "International Journal of Physical Education Sports Management and Yogic Sciences",
-      "issn": [
-        "2231-1394",
-        "2278-795X"
-      ],
-      "aliases": [],
-      "publisher": "",
-      "openalex_2yr": 0.15,
-      "h_index": 8,
-      "works_count": 296,
-      "is_oa": false,
-      "in_doaj": false,
-      "is_preprint_server": false,
-      "topics": [
-        "Health Professions / Physical Therapy, Sports Therapy and Rehabilitation",
-        "Medicine / Orthopedics and Sports Medicine",
-        "Psychology / Developmental and Educational Psychology",
-        "Medicine / Public Health, Environmental and Occupational Health",
-        "Medicine / Physiology (medical)",
-        "Social Sciences / Education"
       ]
     },
     {
@@ -922,7 +922,7 @@
       "openalex_id": "S2764567295",
       "openalex_2yr": 4.01,
       "h_index": 66,
-      "works_count": 1169,
+      "works_count": 1179,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1000,7 +1000,7 @@
       ],
       "publisher": "National Athletic Trainers' Association",
       "openalex_id": "S143305869",
-      "openalex_2yr": 3.25,
+      "openalex_2yr": 3.26,
       "h_index": 159,
       "works_count": 2585,
       "is_oa": true,
@@ -1043,9 +1043,9 @@
       ],
       "publisher": "Elsevier BV",
       "openalex_id": "S181675524",
-      "openalex_2yr": 3.76,
-      "h_index": 363,
-      "works_count": 24623,
+      "openalex_2yr": 3.77,
+      "h_index": 362,
+      "works_count": 24624,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1166,9 +1166,9 @@
       ],
       "publisher": "American Physical Therapy Association",
       "openalex_id": "S7609525",
-      "openalex_2yr": 6.31,
+      "openalex_2yr": 6.32,
       "h_index": 229,
-      "works_count": 4722,
+      "works_count": 4724,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1211,7 +1211,7 @@
       "openalex_id": "S2485047394",
       "openalex_2yr": 10.9,
       "h_index": 127,
-      "works_count": 1276,
+      "works_count": 1274,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -1252,7 +1252,7 @@
       "openalex_id": "S95965737",
       "openalex_2yr": 4.39,
       "h_index": 273,
-      "works_count": 7317,
+      "works_count": 7321,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1296,7 +1296,7 @@
       "openalex_id": "S3207227496",
       "openalex_2yr": 7.88,
       "h_index": 116,
-      "works_count": 1612,
+      "works_count": 1614,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -1331,7 +1331,7 @@
       "openalex_id": "S51654951",
       "openalex_2yr": 5.97,
       "h_index": 214,
-      "works_count": 10240,
+      "works_count": 10245,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1370,7 +1370,7 @@
       ],
       "publisher": "Wolters Kluwer",
       "openalex_id": "S28966261",
-      "openalex_2yr": 3.13,
+      "openalex_2yr": 3.14,
       "h_index": 305,
       "works_count": 53076,
       "is_oa": true,
@@ -1409,7 +1409,7 @@
       "openalex_id": "S14544163",
       "openalex_2yr": 0.46,
       "h_index": 408,
-      "works_count": 94105,
+      "works_count": 94106,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1447,9 +1447,9 @@
       ],
       "publisher": "",
       "openalex_id": "S4386622127",
-      "openalex_2yr": 2.16,
+      "openalex_2yr": 2.07,
       "h_index": 15,
-      "works_count": 3179,
+      "works_count": 3185,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1526,8 +1526,8 @@
       "publisher": "Public Library of Science",
       "openalex_id": "S202381698",
       "openalex_2yr": 4.53,
-      "h_index": 656,
-      "works_count": 345851,
+      "h_index": 657,
+      "works_count": 345956,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -1607,6 +1607,26 @@
       "if_provider": "easyscholar"
     },
     {
+      "name": "Quality in Sport",
+      "issn": [
+        "2450-3118"
+      ],
+      "aliases": [],
+      "publisher": "Kazimierz Wielki University in Bydgoszcz",
+      "openalex_2yr": 0.76,
+      "h_index": 17,
+      "works_count": 3127,
+      "is_oa": true,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Public Health, Environmental and Occupational Health",
+        "Medicine / Orthopedics and Sports Medicine",
+        "Medicine / Physiology (medical)",
+        "Biochemistry, Genetics and Molecular Biology / Molecular Biology"
+      ]
+    },
+    {
       "name": "Research in Sports Science",
       "issn": [
         "2687-3907"
@@ -1644,7 +1664,7 @@
       "openalex_id": "S199863227",
       "openalex_2yr": 5.21,
       "h_index": 229,
-      "works_count": 5009,
+      "works_count": 5011,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1712,7 +1732,7 @@
       "publisher": "Emerald Publishing Limited",
       "openalex_2yr": 2.51,
       "h_index": 66,
-      "works_count": 3703,
+      "works_count": 3705,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1748,7 +1768,7 @@
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "openalex_id": "S4210234981",
       "openalex_2yr": 6.32,
-      "h_index": 93,
+      "h_index": 94,
       "works_count": 2833,
       "is_oa": true,
       "in_doaj": true,
@@ -1830,7 +1850,7 @@
       ],
       "publisher": "Springer Nature",
       "openalex_id": "S2736513330",
-      "openalex_2yr": 9.91,
+      "openalex_2yr": 9.9,
       "h_index": 101,
       "works_count": 1167,
       "is_oa": true,
@@ -1905,6 +1925,30 @@
       "if_provider": "easyscholar"
     },
     {
+      "name": "The Bulletin of Contemporary Clinical Medicine",
+      "issn": [
+        "2071-0240",
+        "2079-553X"
+      ],
+      "aliases": [
+        "VSKM",
+        "The Bulletin of contemporary clinical medicine"
+      ],
+      "publisher": "",
+      "openalex_2yr": 0.39,
+      "h_index": 19,
+      "works_count": 2199,
+      "is_oa": true,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Medicine / Pulmonary and Respiratory Medicine",
+        "Medicine / Epidemiology",
+        "Medicine / Infectious Diseases",
+        "Medicine / Cardiology and Cardiovascular Medicine"
+      ]
+    },
+    {
       "name": "The Journal of Strength and Conditioning Research",
       "aliases": [
         "J Strength Cond Res",
@@ -1960,8 +2004,8 @@
       ],
       "publisher": "arXiv",
       "openalex_2yr": 5.81,
-      "h_index": 946,
-      "works_count": 915424,
+      "h_index": 947,
+      "works_count": 916896,
       "is_oa": true,
       "in_doaj": false,
       "is_preprint_server": true,
@@ -1974,18 +2018,15 @@
     }
   ],
   "unresolved": [
-    "2026 international conference advancements smart secure intelligent computing assic",
-    "2026 systems technologies digital healthcare stdh",
-    "american journal ai cyber computing management",
     "current issues sport science ciss",
     "gymnasium",
+    "home",
     "international conference bioinformatics computational biology",
-    "international journal humanities social sciences development studies ijhsd",
-    "journal multidisciplinary sciences innovations",
+    "journal rol sport sciences",
+    "journal sport education coaching health jocca",
     "mayo clinic proceedings digital health",
     "modern sport",
-    "pain joints spine",
-    "proceedings 2025 2nd international conference sports technology performance analysis",
-    "shooting journal sport health education"
+    "retos",
+    "strength conditioning journal"
   ]
 }
