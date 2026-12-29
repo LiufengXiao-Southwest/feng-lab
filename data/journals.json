@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "jcr_year": "2024",
   "sources": {
     "easyscholar": "easyscholar.cc — JCR impact factor, JCR quartile, CAS tiers; refreshed every run",
@@ -8,7 +8,7 @@
     "openalex": "api.openalex.org — names, ISSNs, h-index, OA status; refreshed every run"
   },
   "attribution": "SCImago, (n.d.). SJR — SCImago Journal & Country Rank [Portal]. Powered by Scopus.",
-  "count": 62,
+  "count": 63,
   "journals": [
     {
       "name": "Annals of Biomedical Engineering",
@@ -198,7 +198,7 @@
       "publisher": "Springer Science+Business Media",
       "openalex_id": "S205145379",
       "openalex_2yr": 3.66,
-      "h_index": 268,
+      "h_index": 269,
       "works_count": 12213,
       "is_oa": false,
       "in_doaj": false,
@@ -416,7 +416,7 @@
       "openalex_id": "S52732750",
       "openalex_2yr": 5.42,
       "h_index": 253,
-      "works_count": 20720,
+      "works_count": 20722,
       "is_oa": true,
       "in_doaj": true,
       "is_preprint_server": false,
@@ -521,6 +521,26 @@
       "esi": "临床医学",
       "jcr_year": "2024",
       "if_provider": "easyscholar"
+    },
+    {
+      "name": "Genetics and Molecular Research",
+      "issn": [
+        "1676-5680"
+      ],
+      "aliases": [
+        "Genet Mol Res"
+      ],
+      "publisher": "Research Foundation of Ribeirão Preto",
+      "openalex_2yr": 0.62,
+      "h_index": 77,
+      "works_count": 10254,
+      "is_oa": false,
+      "in_doaj": false,
+      "is_preprint_server": false,
+      "topics": [
+        "Biochemistry, Genetics and Molecular Biology / Genetics",
+        "Agricultural and Biological Sciences / Plant Science"
+      ]
     },
     {
       "name": "IEEE Journal of Biomedical and Health Informatics",
@@ -679,7 +699,7 @@
       "publisher": "RS Global (Poland)",
       "openalex_2yr": 0.78,
       "h_index": 15,
-      "works_count": 3419,
+      "works_count": 3444,
       "is_oa": true,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -729,7 +749,7 @@
       "publisher": "Human Kinetics",
       "openalex_id": "S54215592",
       "openalex_2yr": 2.9,
-      "h_index": 132,
+      "h_index": 133,
       "works_count": 1586,
       "is_oa": false,
       "in_doaj": false,
@@ -1002,8 +1022,8 @@
       "publisher": "Elsevier BV",
       "openalex_id": "S181675524",
       "openalex_2yr": 3.77,
-      "h_index": 362,
-      "works_count": 24630,
+      "h_index": 363,
+      "works_count": 24631,
       "is_oa": false,
       "in_doaj": false,
       "is_preprint_server": false,
@@ -1125,7 +1145,7 @@
       "publisher": "American Physical Therapy Association",
       "openalex_id": "S7609525",
       "openalex_2yr": 6.32,
-      "h_index": 229,
+      "h_index": 230,
       "works_count": 4724,
       "is_oa": false,
       "in_doaj": false,
@@ -1167,8 +1187,8 @@
       ],
       "publisher": "Elsevier BV",
       "openalex_id": "S2485047394",
-      "openalex_2yr": 10.9,
-      "h_index": 127,
+      "openalex_2yr": 10.91,
+      "h_index": 128,
       "works_count": 1274,
       "is_oa": true,
       "in_doaj": true,
@@ -1208,7 +1228,7 @@
       ],
       "publisher": "Taylor & Francis",
       "openalex_id": "S95965737",
-      "openalex_2yr": 4.4,
+      "openalex_2yr": 4.41,
       "h_index": 274,
       "works_count": 7323,
       "is_oa": false,
@@ -1484,7 +1504,7 @@
       "publisher": "Public Library of Science",
       "openalex_id": "S202381698",
       "openalex_2yr": 4.54,
-      "h_index": 658,
+      "h_index": 659,
       "works_count": 345956,
       "is_oa": true,
       "in_doaj": true,
@@ -1710,7 +1730,7 @@
       ],
       "publisher": "Multidisciplinary Digital Publishing Institute",
       "openalex_id": "S4210234981",
-      "openalex_2yr": 6.33,
+      "openalex_2yr": 6.34,
       "h_index": 94,
       "works_count": 2833,
       "is_oa": true,
@@ -1750,7 +1770,7 @@
       ],
       "publisher": "Springer Science+Business Media",
       "openalex_id": "S137994755",
-      "openalex_2yr": 15.17,
+      "openalex_2yr": 15.18,
       "h_index": 395,
       "works_count": 4431,
       "is_oa": false,
@@ -1948,7 +1968,7 @@
       "publisher": "arXiv",
       "openalex_2yr": 5.82,
       "h_index": 948,
-      "works_count": 918839,
+      "works_count": 918815,
       "is_oa": true,
       "in_doaj": false,
       "is_preprint_server": true,
@@ -1973,7 +1993,6 @@
     "pain joints spine",
     "proceedings 2025 2nd international conference sports technology performance analysis",
     "research square",
-    "shooting journal sport health education",
-    "strength conditioning journal"
+    "shooting journal sport health education"
   ]
 }
